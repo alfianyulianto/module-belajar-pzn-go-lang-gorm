@@ -1,0 +1,29 @@
+** Query Condition **
+- Selain menggunakan Inline Parameter, kita juga bisa mengguankan method Where() untuk mengubah kondisi query yang akan kita buat
+- https://gorm.io/docs/query.html#Conditions
+
+** Or Condition **
+- Secara default saat kita menggunakan Where(), kondisi akan digabungkan menggunakan AND operator
+- Jika kita ingin menggunakan OR operator kita bisa menggunakan method Or()
+- https://gorm.io/docs/query.html#Or-Conditions
+
+** Not Conditon **
+- Dan jika kita ingin menambahkan NOT Operator kita bisa menggunakan method Not()
+- https://gorm.io/docs/query.html#Not-Conditions
+
+** Select Fields **
+- Secara default semua kolom akan di select dan dimasukan ke field Model
+- Jika misal kita ingin mengguankan kolom apa saja yang mau di select, kita bisa menggunakan method Select(colums)
+- https://gorm.io/docs/query.html#Selecting-Specific-Fields
+
+** Struct dan Map **
+- Saat kita menggunakan Where(), Or() dan Not() kita juga bisa menggunakan parameter Struct dan Map
+- Secara otomatis field atau key akan dijadikan kolom query, dan value akan dijadikan value query
+- Ini cocok ketika pada kasus kita kita butuh query yang dinamis, sehingga kolom yang dicari bisa berbeda-beda sesuai kondisi pencarian
+- https://gorm.io/docs/query.html#Struct-Map-Conditions
+
+** Order, Limit dan Offset **
+- Untuk melakukan sorting, kita juga bisa menggunakan method Order()
+- Dan untuk melakukan paging, kita juga bisa menggunakan method Limit() dan Offset()
+- https://gorm.io/docs/query.html#Order
+- https://gorm.io/docs/query.html#Limit-Offset

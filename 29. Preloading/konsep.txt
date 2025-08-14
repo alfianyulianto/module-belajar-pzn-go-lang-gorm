@@ -1,0 +1,13 @@
+** Preloading **
+-Sebelumnya kita sudah tahu bahwa untuk melakukan loading relasi, kita bisa menggunakan Preloading()
+- Bagaimana jika kita ingin menambahkan kondisi ketika melakukan Preloading?
+- Kita bisa tambahkan Inline Condition ketika melakukan Preloading
+
+** Nested Preloading **
+- Preloading juga bisa dilakukan untuk relasi yang Nested
+- Misal kita akan melakukan query untuk model Wallet, kita ingin melakukan Preload ke User dan juga ke Address nya
+- Kita bisa gunakan Preloading dengan menggunakan . (titik), misal “User.Addresses”
+
+** Preload All **
+- Jika kita ingin melakukan Preload semua relasi di Model, kita bisa menggunakan clauses.Associations ketika melakukan Preloading()
+- Namun perlu diingat, bahwa Preload All tidak akan melakukan load Nested Relation

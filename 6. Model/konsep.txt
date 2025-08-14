@@ -1,0 +1,17 @@
+** Model **
+- Model atau Entity adalah struct representasi dari table di database
+- Saat kita membuat table di database, direkomendasikan membuat struct representasinya
+- Hal ini agar kita tidak perlu melakukan pembuatan perintah SQL secara manual lagi
+- https://gorm.io/docs/models.html
+
+** Convention **
+- Saat membuat struct, secara default GORM akan melakukan mapping secara otomatis, dimana nama table akan dipilih dari nama Struct menggunakan lower_case jamak, sedangkan nama kolom akan dipilih menggunakan lower_case
+- Selain itu secara otomatis GORM akan memiliki field ID sebagai primary key
+- Namun sebanarnya disarankan dibandingkan dilakukan secara otomatis menggunkaan GORM, lebih baik kita deklarasikan secara menual menggunakan tag
+- https://gorm.io/docs/models.html#Fields-Tags
+
+** Table Name **
+- Secara default nama table akan menggunakan lower_case dan jamak
+- Misal struct User akan mengguankan table users
+- Misal struct OrderDetail akan menggunakan table order_details
+- Namun jika kita ingin menggunakan manual nama table nya kita bisa menggunakan interface Tabler, yang mewajibkan membuat method dengan nama TableName()

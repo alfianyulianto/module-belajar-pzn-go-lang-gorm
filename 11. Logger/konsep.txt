@@ -1,0 +1,4 @@
+** Logger **
+- Secara defaul perintah SQL yang dieksekusi oleh GORM tidak akan di log
+- Kita bisa mengubah log dari GORM menggunakan gorm.Config{} ketika membuat koneksi
+- https://gorm.io/docs/logger.html

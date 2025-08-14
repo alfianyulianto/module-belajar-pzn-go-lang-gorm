@@ -1,0 +1,5 @@
+** Model Struct **
+- GORM sebenarnya menyediakan sebuah struct bernama Model yang berisi field ID, CreatedAt, UpdatedAt dan DeletedAt
+- Ini cocok ketika kita menggunakan field yang sesuai dengan convetion nya GORM
+- Contoh misal kita bisa menggunakan struct Model ini ketika kita membuat model Todo
+- https://gorm.io/docs/models.html#gorm-Model

@@ -1,0 +1,4 @@
+** Delete **
+- Untuk melakukan penghapusan data, kita bisa mengguankan method Delete()
+- Method Delete() ini juga mendukung Inline Condition atau menggunakan Where() method
+- https://gorm.io/docs/delete.html

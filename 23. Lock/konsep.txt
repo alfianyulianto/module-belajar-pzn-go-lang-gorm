@@ -1,0 +1,6 @@
+** Lock **
+- Hal yang biasa kita lakukan saat menggunakan database adalah melakukan Lock data
+- Bisanya ini dilakukan agar tidak terjadi RACE CONDITION ketika manipulasi data yang sama oleh beberapa request
+- Untuk melakukan Lock menggunakan GORM kita bisa tambahkan Clauses() Locking
+- Kita bisa menentukan jenis Lock nya apakah itu UPDATE, SHARE atau yang lainnnya. Sesuai dengan dukungan database yang kita gunakan
+- http://gorm.io/docs/advanced_query.html#Locking

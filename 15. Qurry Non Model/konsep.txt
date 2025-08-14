@@ -1,0 +1,4 @@
+** Query Non Model **
+- Saat kita menggunakan First(), Take(), Last() dan Find(), GORM melihat struktur table ke Model yang kita gunakan
+- Namun GORM memiliki fitur menyimpan data ke yang bukan Model, contoh, kita hanya ingin melakukan query first_name dan last_name saja ke table Users misalnya. Kita bisa membuat sturct berbeda dibandingkan menggunakan struct model User
+- Jika kita ingin melakukan hal ini, GORM tetap harus tahu, Model mana uang digunakna, caranya dengan kita menggunakan method Model() atau menentukan model yang digunakan

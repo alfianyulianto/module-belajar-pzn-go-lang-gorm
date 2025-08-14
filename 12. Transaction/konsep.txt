@@ -1,0 +1,12 @@
+** Transaction **
+- Transaction hanya terjadi ketika kita menggunakan Database Connection yang sama
+- Saat kita mengguanakan method di gorm.DB, bisa saja tiap Method akan menggunakan Database Connection yang berbeda, karena Connetion Pool nya diatur oleh GORM
+- Jika kita ingin melakukan Transaction, kita bisa menggunakan method Transcation(callback), dan di dalam callback kita bisa membuat semua kode transaction nya
+- https://gorm.io/docs/transactions.html
+
+** Manual Transaction **
+- Selain menggunakan Method Transaction(rollback) kita juga bisa melakukan menajemen trascation secara manual
+- Kita bisa membuat object gorm.DB baru ketika menjalankan transaksi menggunakan method Begin()
+- Ketika ingin melakukan commit, kita bisa menggunakan method Commit()
+- Ketika ingin melakukan rollback, kita bisa menggunakan method Rollback()
+- https://gorm.io/docs/transactions.html#Control-the-transaction-manually

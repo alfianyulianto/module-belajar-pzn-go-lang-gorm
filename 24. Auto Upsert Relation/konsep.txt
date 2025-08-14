@@ -1,0 +1,7 @@
+** Auto Upsert Relation **
+- Saat kita menggunakan relasi, lalu kita ingin melakukan create/update data Model, secara default GORM akan mengecek relasi yang terdapat di data tersebut
+- Jika terdapat data relasi, GORM akan melakukan proses Upsert terhadap data relasinya, sehingga kita tidak perlu melakukan create/update data relasi secara manual
+
+** Skip Auto Create/Update **
+- Jika kita tidak mau melakukan auto create / update data relasi, kita bisa gunakan method Omit() yang berisi clause.Associations
+- Ini memberitahu GORM bahwa kita tidak mau melakukan auto create/update untuk data relasinya

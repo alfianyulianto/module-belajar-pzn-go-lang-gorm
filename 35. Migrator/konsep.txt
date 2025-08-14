@@ -1,0 +1,8 @@
+** Migrator **
+- Sebelumnya kita pernah belajar tentang database migration di kelas Golang Database Migration
+- Sebenarnya GORM sendiri memiliki fitur untuk melakukan Migration secara otomatis.
+- Namun lebih direkomendasikan menggunakan database migration yang mendukung version agar tidak terjadi kesalahan ketika melakukan perubahan schema database
+- Untuk mendapatkan object Migrator, kita bisa menggunakan method Migrator()
+- https://pkg.go.dev/gorm.io/gorm#Migrator
+- Kita tidak akan membahas terlalu panjang fitur Migrator ini, karena jarang sekali digunakan di aplikasi nyata, biasanya hanya digunakan untuk melakukan pengetesan di komputer programmer saja
+- https://gorm.io/docs/migration.html

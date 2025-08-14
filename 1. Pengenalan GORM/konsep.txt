@@ -1,0 +1,11 @@
+** Object Relational Mapping **
+- ORM atau singakatan dari Object Relational Mapping adalah teknik untuk memetakan data dari database relational ke dalam object dalam pemogrmana
+- Ketika kita belajar Golang Database, kita belajar pattern bernama Repository yang digunakan sebagai jembatan komunikasi ke database
+- Saat kita membuat repository kita membuat struct Entity sebagai representasi dari Table di datababase
+- Hal itu sebenarnya sudah bisa dibilang sebuah ORM, namun masih dilakukan secara manual
+
+** GORM **
+- GORM adalah salat satu library untuk implementasi ORM secar otmatis di Golang
+- Denga menggunakan GORM kita bisa fokus memetakan struct Entity tanpa harus memikirkan detail dari implementasi SQL yang harus kita buat untuk manipulasi datanya
+- GORM juga mendukung relasi antar Entity / Table, baik itu one to one, one to many, mapun many to many
+- https://gorm.io/

@@ -1,0 +1,9 @@
+** Query Aggregation **
+- Ada banyak Query Aggregation yang biasanya tersedia di Database
+- Di GORM, hanya menyediakan method Aggregation untuk Count() saja
+- Jika kita ingin melakukan Aggregation misal menggunakan Avg, Sum, Max, dan lain-lain
+- Maka kita harus melakukan secara manual menggunakan Select()
+
+** Group By & Having **
+- GORM juga menyediakan method untuk melakukan Group By menggunakan method Group()
+- Dan untuk melakukan Having menggunakan method Having()

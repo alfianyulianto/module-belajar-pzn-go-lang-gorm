@@ -1,0 +1,18 @@
+package main
+
+import "time"
+
+type Address struct {
+	ID        int64     `gorm:"primary_key;column:id;autoIncrement"`
+	UserId    string    `gorm:"column:user_id"`
+	Address   string    `gorm:"column:address"`
+	CreatedAt time.Time `gorm:"column:created_at;autoCreateTime"`
+	UpdatedAt time.Time `gorm:"column:updated_at;autoCreateTime;autoUpdateTime"`
+
+	//INFO: untuk menamnahkan relation Belongs To di One to Many
+	User User `gorm:"foreignkey:user_id;references:id"`
+}
+
+func (a Address) TableName() string {
+	return "addresses"
+}

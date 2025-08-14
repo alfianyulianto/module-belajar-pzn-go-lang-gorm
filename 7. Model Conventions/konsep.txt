@@ -1,0 +1,32 @@
+** Model Conventions **
+- Saat kita membuat struct untuk Model, jika kita mengikuti aturan dari GORM sebenarnya kita tidak perlu menggunakan tag
+- Kita akan bahas convention yang dilakukan oleh GORM
+- https://gorm.io/docs/conventions.html
+
+** ID Sebagai Primary Key **
+- GORM secara default menggunakan field ID sebagai primary key
+- Jika kita membuat field ID di struct Model secara default akan digunakan sebagai primary key di table
+- Jika kita memilih tag lain selain ID, maka kita harus menggunakan tag `gorm:"primaryKey"`
+https://gorm.io/docs/conventions.html#ID-as-Primary-Key
+
+** Table Name **
+- GORM secara default akan menggunakan nama table dengan format snake_case (lowercase, menggunakan _ sebagai pemisah, dan dijadikan jamak)
+- Misal untuk sebuah struct User akan menggunakan nama table users
+- Untuk struct OrderDetail akan menggunakan nama table order_details
+- Jika kita merubah nama default table nya, maka kita harus implementasi interface Tabler dengan menambahkan method TableName()
+- https://gorm.io/docs/conventions.html#TableName
+
+** Column Name **
+- GORM secara default akan menggunakan snake_case untuk nama kolom dari struct Model yang kita buat
+- Misal field ID artinya kolom id
+- Jika field FirstName artinya kolom first_name
+- Jika kita ingin merubah nama kolom kita bisa menggunkaan tag `gorm:"column:nama_kolom"`
+- https://gorm.io/docs/conventions.html#Column-Name
+
+** Timestamp Tracking **
+- GORM memiliki fitur timestamp tracking yaitu melakukan perubahan otomais untuk waktu dibuat dan diubah nya Model menggunakan field CreatedAt dan UpdatedAt
+- CreatedAt dan UpdatedAt secara default menggunakan time.Now() ketika dibuat
+- UpdatedAt akan selalu diubah menjadi time.Now() ketika diupdate datanya
+- Jika kita ingin merubah nama field nya, kita bisa tambahkan `gorm:"autoCreateTime:true"` untuk CreatedAt
+- Dan menggunakan `gorm:"autoUpdateTime:true"` untuk updatedAt
+- https://gorm.io/docs/conventions.html#Timestamp-Tracking

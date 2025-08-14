@@ -1,0 +1,10 @@
+** Raw SQL **
+- Sebelum kita belajar dengan fitur ORM di GORM, kita akan membahas tentanf bagaimana cara menggunakan Raw SQL
+- Raw SQL artinya menggunakan query SQL secara manual
+- Terdapat dua jenis SQL untuk melakukan Query (Select), atau untuk mengubah data (Insert,Update, Delete)
+- Untuk melakukan Query kita bisa menggunakan method Raw(sql) di gorm.DB
+- Dan untuk manipulasi data, bisa menggunakan method Exec(sql) di gorm.DB
+
+** sql.Row & sql.Rows **
+- GORM sendiri didalamnya tetap menggunakan package sql bawaan dari Golang
+- Jika kita ingin mendapatkan hasil Query dalam bentuk sql.ROws, kita bisa menggunakan method Rows() setelah melakukan Query

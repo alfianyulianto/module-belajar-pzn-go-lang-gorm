@@ -1,0 +1,11 @@
+** Create **
+- Untuk memasukan data ke dalam database, kita tidak perlu membuat insert data secara manual
+- GORM bisa membaca data dari Model yang sudah kita buat, lalu secara otomatis akan membuatkan perintah SQL sesuai dengan data Model yang kita mau
+- Kita bisa menggunakan method Create() pada gorm.DB
+- https://gorm.io/docs/create.html
+
+** Batch Insert **
+- Saat kita menggunakan Create() Method, maka tiap data akan dibuatkan SQL Insert
+- Kadang ketika kita ingin memasukan banyak data sekaligus ada baiknya kita menggunakan sekali SQL Insert agar lebih efektif
+- GORM mendukung hal ini menggunakan method Create(slices), atau jika ingin menentukan jumlah data per SQL Insert, kita bisa gunakan CreateInBatches(slices, size)
+- https://gorm.io/docs/create.html#Batch-Insert

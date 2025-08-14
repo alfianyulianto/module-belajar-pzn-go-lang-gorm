@@ -1,0 +1,21 @@
+** Soft Delete **
+- Soft Delete adalah salah satu  praktek yang sering dilakukan ketika membuat aplikasi
+- Soft Delete merupakan praktek menghapus data, tanpa menghapus data dari database
+- Praktek ini membuat satu kolom biasanya berupa tipe data timestamp yang berisi waktu dihapus
+- Jika kolom tersebut berisi data, maka data tersebut dianggap sudah dihapus
+- https://gorm.io/docs/delete.html#Soft-Delete
+- https://gorm.io/docs/models.html#gorm-Model
+
+** GORM Soft Delete **
+- GORM mendukung fitur Soft Delete secara otomatis, caranya kita cukup membuat field DeletedAt dengan time gorm.DeletedAt (alias untuk time.Time)
+- Jika GORM mendeteksi ada field dengan nama DeletedAt, secara otomatis GORM akan melakukan Soft Delete
+- Selain itu ketika melakukan Query, secara otomatis juga GORM akan menambah filter Soft Delete yang artinya hasil query hanya data yang belum di delete
+
+** Uscoped **
+- Jika kita ingin mengambil data termasuk data yang sudah di Soft Delete, kita bisa menggunakan method Unscoped()
+- Method Unscoped() juga bisa digunakan jika kita benar-benar mau melakukan hard delete permanen di database
+- https://gorm.io/docs/delete.html#Find-soft-deleted-records
+
+** Peringatan **
+- Saat menggunakan Soft Delete, perhatikan penggunaan Primary Key atau Unique Index
+- Ketika data sudah dihapus secara Soft Delete, sebenarnya data masih ada di table, oleh karena itu pastikan data primary key atau unique index tidak duplicate dengan data yang sudah dihapus secara soft delete

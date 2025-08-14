@@ -1,0 +1,5 @@
+** Auto Increment **
+- Salah satu fitur yang biasa ada di database adalah Auto Increment untuk Primary Key
+- Contoh di MySQL ada AUTO_INCREMENT atau di PostgresSQL ada SERIAL
+- GORM mendukung pembuatan ID yang Auto Increment dan secara otomatis akan melakukan query data ID setelah kita Create() datanya, sehingga tidak perlu melakukan query secar manual lagi
+- Untuk memberi tahu bahwa field Auto Increment kita harus gunakan tag `gorm:"autoIncrement"`

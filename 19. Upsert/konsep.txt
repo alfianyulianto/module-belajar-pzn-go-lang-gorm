@@ -1,0 +1,18 @@
+** Upsert **
+- Sebelumnya kita sudah menggunakan method Save() untuk UPDATE
+- Method Save() sebenarnya memiliki kemampuan untuk mendeteksi apakah harus melakukan Update atau Create
+- Jika data yang kita kirim tidak ada value ID maka secara default akan melakukan Create
+- Jika data yang kita kirim ada value ID maka akan melakukan Update
+- Hal ini mungkin cocok untuk jenis data yang ID nya adalah Auto Increment, karena tidak butuh ID ketika melakukan create
+- https://gorm.io/gen/clause.html#Upsert
+
+** Data Non Auto Increment **
+- Bagaiman dengan jenis data yang memiliki ID tidak auto increment, misal data User sebelumnya
+- Untunya Save() juga bisa digunakan untuk proses otomatis Create
+- Jadi Save() akan mencoba melakukan Update terlebih dahulu, ketika mendeteksi jumlah EffectedRow nya adalah 0, secara otomatis Save() akan melakukan proses Create
+
+
+** On Conflict **
+- GORM juga menawarkan pengaturan Conflic di mehtod Create()
+- Dengan pengaturan ini kita bisa menentukan ketika kita coba Create() data, lalu terjadi conflict (data sudah ada), apa yang mau kita lakukan?
+- Kita bisa mengubah pengaturan conflict ini menggunakan method Clauses()

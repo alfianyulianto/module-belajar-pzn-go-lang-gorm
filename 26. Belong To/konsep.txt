@@ -1,0 +1,14 @@
+** Belongs To di One to Many **
+- Saat kita membuat relasi One to Many, ada sudut pandang lain dari Model sebelahnya, yaitu relasi Many to One
+- Pada kasus ini, kita bisa menggunakan relasi Belongs To (milik) di GORM
+- Contoh sebelumnya kita tahu bahwa User punya banyak Address, artinya Address milik (belongs to) User
+- Kita bisa tambahkan relasi ini di model Address, agar ketika kita melakukan query ke model Address, kita juga bisa mendapatkan informasi relasi User nya
+- Cara membuatnya mirip seperti ketika membuat relasi One to One
+- https://gorm.io/docs/belongs_to.html
+
+** Belongs To di One to One **
+- Selain di One to Many, sebenarnya Belongs To bisa diimplementasikan di relasi One to One
+- Sebelumnya kita tahu bahwa User punya satu (Has One) Wallet, artinya Wallet itu milik (Belongs To) User
+- ita bisa tambahkan field User di Wallet sebagai relasi Belongs To
+- Namun, karena di Golang, cyclic (sebuah struct butuh struct lain tapi struct tersebut butuh struct saat lain juga) itu tidak boleh, maka untuk menambahkan relasi Belongs To di One to One, kita perlu menggunakan Pointer
+

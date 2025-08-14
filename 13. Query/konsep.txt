@@ -1,0 +1,22 @@
+** Query **
+- Sama seperti Create(), GORM juga bisa secara otomatis membuat SQL SELECT dari Model yang kita buat
+- Sehingga kita tidak perlu lagi membuat SQL SELECT secara manual
+- https://gorm.io/docs/query.html
+
+** Single Object **
+- GORM menyediakan beberapa Method untuk mengambil single object dari database
+- First(), digunakan untuk mengambil data pertama yang diurutkan berdasarkan id
+- Take(), digunakan untuk mengambil satu data tanpa diurutkan
+- Last(), digunakna untuk mengambil data terakhir yang diurutkan bersarkan id
+- Jika data tidak ditemukan maka akan error gorm.ErrRecordNotFound
+- https://gorm.io/docs/query.html#Retrieving-a-single-object
+
+** Inline Conditon **
+- Saat kita menggunakan method First, Take atau Last, terdapat parameter selanjutnya bernama Inline Condition
+- Inline Condition tersebut secara otomatis akan menjadi kondisi WHERE di SQL SELECT nya
+- https://gorm.io/docs/query.html#Inline-Condition
+
+** Query All Object **
+- GORM juga bisa digunakan untuk melakukan QUERY untuk semua data di table menggunakan method Find()
+- Sama seperti method seleblumnya, method Find() juga mendukung Inline Condition jika kita mau tambahkan kondisi WHERE nya
+- https://gorm.io/docs/query.html#Retrieving-all-objects

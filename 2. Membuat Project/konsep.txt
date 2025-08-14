@@ -1,0 +1,14 @@
+** Membuat Project **
+- Buat folder belajar-golang-gorm
+- git mod init nama_module
+- Tambahkan library testify
+- go get github.com/stretchr/testify
+
+** Menabahkan Library Untuk GORM **
+- go get gorm.io/gorm
+- Tentukan mau menggunakan database apa?
+- go get gorm.io/driver/sql
+- go get gorm.io/driver/mysql
+- go get gorm.io/driver/postgres
+- go get gorm.io/driver/sqlserver
+- go get gorm.io/driver/clickhouse

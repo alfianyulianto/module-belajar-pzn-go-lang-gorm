@@ -1,0 +1,6 @@
+** Database Connection **
+- Hal pertama yang perlu kita lakukan sebelum menggunakan GORM, adalah membuat koneksi ke database
+- Gunakan database yang sesuai dengan yang kita gunakan
+- Untuk membuat koneksi ke database, kita bisa gunakan function gorm.Open()
+- Setiap database memiliki config masing-masing kita bisa lihat semua config di database di halaman ini :
+- https://gorm.io/docs/connecting_to_the_database.html

@@ -1,0 +1,11 @@
+** Update **
+- Untuk melakukan update data Model yang sudah kita modifikasi, kita bisa menggunakan method Save() di gorm.DB
+- Secara otomatis semua kolom yang memiliki permission untuk di update, akan di update ke database
+- https://gorm.io/docs/update.html
+
+** Update Selected Column **
+- Secara default melakukan Save() untuk data Model, akan melakukan update semua kolom, walaupun tidak berubah
+- Jika kita ingin menentukan hanya beberapa kolom yang ingin di update, kita bisa menggunakan method Updates()
+- Atau menggunakan Update(kolom, value) jika hanya ingin melakukan update satu kolom saja
+- https://gorm.io/docs/update.html#Update-single-column
+- https://gorm.io/docs/update.html#Updates-multiple-columns

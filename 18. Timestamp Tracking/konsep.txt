@@ -1,0 +1,10 @@
+** Timestamp Tracking **
+- Seperti yang sudah dibahas di materi Convetins, bahwa GORM mendukung field CreatedAt dan UpdatedAt sebagai Timestamp Tracking
+- Atau jika ingin menggunakan field yang berbeda, kita bisa tambahkan tag `gorm:"autoCreateTime"` atau `gorm:"autoUpdateTime"`
+
+** Tipe Data Temestamp Tracking **
+- Sebelumnya kita gunakan tipe data time.Time sebagai field untuk Timestamp Tracking
+- Namun, sebenarnya kita bisa ubah tipe datanya jika kita mau
+- GORM mendukung tipe data dalamm bentuk number,diaman satuannya bisa kita ganti menjadi milli untuk millisecond atau nano untuk nanosecond, semuanya disimpan dalam waktu epoch unix time
+- Misall `gorm:"autoCreateTime:milli"` atau `gorm:"autoUpdateTime:mill"`
+- https://currentmillis.com/

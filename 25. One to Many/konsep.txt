@@ -1,0 +1,5 @@
+** One to Many **
+- Relasi One to Many adalah relasi dimana data di tabel bisa memiliki relasi ke banyak data di tabel lain
+- Di GORM, One to Many juga disebut relasi Has Many
+- Untuk membuat relasi One to Many, kita bisa gunakan field dengan tipe Slice Model yang berelasi
+- Kita juga bisa menentukan informasi seperti foreignKey dan references nya, sama seperti ketika menggunakan relasi One to One

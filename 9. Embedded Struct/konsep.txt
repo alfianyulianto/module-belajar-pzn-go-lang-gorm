@@ -1,0 +1,9 @@
+** Embedded Struct **
+- Secara default field di Model akan mejadi kolom di table, kecuali yang menggunakan - field perimission
+- Namun bagaiaman jika ternyata field yang kita buat banyak?
+- Kadang-kadang, ada baiknya kita simpan field yang sejenisnya dalam Struct yang berbeda
+- Untungnya GORM memiliki fitur bernama Embedded Struct dimana kita bisa melakukan embedded struct dalam field di Model, sehingga seluruh isi field di embedded struct akan dianggap field di Model utamanya
+- Misal kita akan tambahkan kolom first_name, middle_name, dan last_name pada table users
+- Lalu kita akan buat dalam embedded struct Name
+- Kita bisa guanakan tag `gorm:"embedded"` untuk menandainya sebagai embedded struct
+- https://gorm.io/docs/models.html#Embedded-Struct
